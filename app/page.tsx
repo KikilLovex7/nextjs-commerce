@@ -1,21 +1,17 @@
-import { Carousel } from "components/carousel";
-import { ThreeItemGrid } from "components/grid/three-items";
-import Footer from "components/layout/footer";
+import { CompoundInterestCalculator } from "components/compound-interest-calculator";
 
 export const metadata = {
+  title: "Nest Egg — Compound interest calculator",
   description:
-    "High-performance ecommerce store built with Next.js, Vercel, and Shopify.",
+    "Visualize how your savings can grow with compound interest over time.",
   openGraph: {
     type: "website",
+    title: "Nest Egg — Compound interest calculator",
+    description:
+      "Visualize how your savings can grow with compound interest over time.",
   },
 };
 
 export default function HomePage() {
-  return (
-    <>
-      <ThreeItemGrid />
-      <Carousel />
-      <Footer />
-    </>
-  );
+  return <CompoundInterestCalculator />;
 }
